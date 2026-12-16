@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Тренажёр по бухгалтерскому учёту (15 задач)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Бухгалтерский тренажёр</h1>
+      <p class="subtitle">15 задач (по 5 на каждый раздел: от простых к сложным). Введите сумму, Дт и Кт</p>
+    </header>
+
+    <div class="controls">
+      <div class="filter-group">
+        <label for="topicFilter">Раздел учёта:</label>
+        <select id="topicFilter">
+          <option value="all">Все разделы (15 задач)</option>
+          <option value="cash">1. Касса, расчётный счёт и подотчёт (5 задач)</option>
+          <option value="settlements">2. Подрядчики и счета 70, 75, 76 (5 задач)</option>
+          <option value="assets">3. ОС, НМА и финансовые вложения (5 задач)</option>
+        </select>
+      </div>
+      <div class="score-box" id="scoreBox">Верно решено строк: 0 из 0</div>
+    </div>
+
+    <main id="tasksContainer"></main>
+
+    <div class="global-actions">
+      <button type="button" class="btn btn-primary" id="checkAllBtn">Проверить все</button>
+      <button type="button" class="btn btn-secondary" id="resetAllBtn">Сбросить ответы</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
